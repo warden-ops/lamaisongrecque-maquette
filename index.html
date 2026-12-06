@@ -3,24 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta http-equiv="x-ua-compatible" content="ie=edge">
-<title>Restaurant grec à Sherbrooke, apportez votre vin | Brochetterie La Maison Grecque</title>
-<meta name="description" content="Brochetterie La Maison Grecque, restaurant grec à Sherbrooke depuis plus de 20 ans. Brochettes, souvlaki-pita, fruits de mer et grillades. Apportez votre vin. 514, rue Galt O. 819-822-1711.">
+<title>Restaurant grec à Sherbrooke | La Maison Grecque</title>
+<meta name="description" content="Brochetterie grecque à Sherbrooke depuis plus de 20 ans : brochettes, souvlaki-pita et fruits de mer. Apportez votre vin. Appelez le 819-822-1711.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:type" content="restaurant">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brochetterie La Maison Grecque">
+<meta property="og:url" content="https://brochetterie.roymarketing.ca/">
+<meta property="og:image" content="https://brochetterie.roymarketing.ca/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14233D">
+<link rel="canonical" href="https://brochetterie.roymarketing.ca/">
 <meta property="og:locale" content="fr_CA">
 <meta property="og:title" content="Brochetterie La Maison Grecque, Sherbrooke">
 <meta property="og:description" content="Brochettes, souvlaki-pita et grillades grecques. Apportez votre vin. 514, rue Galt O, Sherbrooke.">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
-<link rel="preload" as="image" href="assets/img/stock/hero-brochettes.webp" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="assets/css/bootstrap.min.css">
-<link rel="stylesheet" href="assets/css/fa-free.min.css">
-<link rel="stylesheet" href="assets/css/animate.css">
-<link rel="stylesheet" href="assets/css/meanmenu.css">
-<link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-<link rel="stylesheet" href="assets/css/fonts.css">
-<link rel="stylesheet" href="assets/css/main.css">
-<link rel="stylesheet" href="assets/css/custom.css">
+<link rel="preload" as="image" href="assets/img/stock/hero-brochettes-sq-900.webp" imagesrcset="assets/img/stock/hero-brochettes-sq-600.webp 600w, assets/img/stock/hero-brochettes-sq-900.webp 900w" imagesizes="(max-width:991px) 340px, 600px" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/deco/hero-bg.webp" type="image/webp">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/PlayfairDisplay-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Nunito-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/Signika-normal-latin.woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.min.css">
 <!-- TODO client: la fermeture du samedi (20 h ou 20 h 30) est a confirmer. Le site actuel affiche ven-sam 16 h a 20 h 30. -->
 <!-- TODO lancement: remplacer l'URL de previsualisation par https://www.lamaisongrecque.ca/ (ou le domaine final) et retirer noindex. -->
 <script type="application/ld+json">
@@ -30,14 +35,10 @@
   "name": "Brochetterie La Maison Grecque",
   "url": "https://brochetterie.roymarketing.ca/",
   "telephone": "+1-819-822-1711",
-  "servesCuisine": [
-    "Greek",
-    "Grecque"
-  ],
-  "priceRange": "$$",
+  "servesCuisine": "Grecque",
   "acceptsReservations": "True",
   "menu": "https://brochetterie.roymarketing.ca/#menu",
-  "image": "https://brochetterie.roymarketing.ca/assets/img/stock/hero-brochettes.webp",
+  "image": "https://brochetterie.roymarketing.ca/assets/img/og.jpg",
   "paymentAccepted": "Comptant, Interac, carte-cadeau, Visa, Mastercard, American Express",
   "address": {
     "@type": "PostalAddress",
@@ -75,11 +76,11 @@
 <body>
 <div class="page-wrapper" id="accueil">
 
-<div class="preloader"><div class="loader"></div></div>
-<button id="back-top" class="back-to-top" aria-label="Retour en haut"><i class="fa-solid fa-arrow-up"></i></button>
+<a href="#contenu" class="skip-link">Aller au contenu</a>
+<button id="back-top" class="back-to-top" aria-label="Retour en haut" type="button"><i class="fa-solid fa-arrow-up"></i></button>
 
 <!-- Menu mobile -->
-<div class="fix-area">
+<aside class="fix-area" aria-label="Menu mobile">
  <div class="offcanvas__info">
   <div class="offcanvas__wrapper">
    <div class="offcanvas__content">
@@ -96,7 +97,7 @@
    </div>
   </div>
  </div>
-</div>
+</aside>
 <div class="offcanvas__overlay"></div>
 
 <!-- En-tête -->
@@ -106,15 +107,15 @@
    <div class="header-one-top-wrap">
     <div class="logo-hides"></div>
     <div class="header-top-wrap">
-     <button class="array-prev" aria-label="Précédent"><i class="fa-solid fa-chevron-left"></i></button>
+     <button class="array-prev" aria-label="Message précédent" type="button"><i class="fa-solid fa-chevron-left"></i></button>
      <div class="swiper head-top-slider">
       <div class="swiper-wrapper">
        <div class="swiper-slide"><p>Apportez votre vin. Plus de 20 ans de cuisine grecque à Sherbrooke.</p></div>
-       <div class="swiper-slide"><p>Ouvert du mardi au dimanche dès 16 h. Fermé le lundi.</p></div>
+       <div class="swiper-slide"><p>Ouvert du mardi au dimanche dès 16&nbsp;h. Fermé le lundi.</p></div>
        <div class="swiper-slide"><p>Réservations et pour emporter&nbsp;: 819-822-1711</p></div>
       </div>
      </div>
-     <button class="array-next" aria-label="Suivant"><i class="fa-solid fa-chevron-right"></i></button>
+     <button class="array-next" aria-label="Message suivant" type="button"><i class="fa-solid fa-chevron-right"></i></button>
     </div>
    </div>
   </div>
@@ -164,7 +165,7 @@
      </div>
      <div class="header-right d-flex justify-content-end align-items-center">
       <p class="seller-text">Réserver <b><a href="tel:+18198221711">819-822-1711</a></b></p>
-      <div class="header__hamdish my-auto d-xl-none"><div class="sidebar__toggle"><span></span><span></span><span></span></div></div>
+      <div class="header__hamdish my-auto d-xl-none"><button type="button" class="sidebar__toggle" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button></div>
      </div>
     </div>
    </div>
@@ -173,40 +174,43 @@
 </header>
 
 <!-- Héros -->
+<main id="contenu">
 <section class="hero-section fix hero-1 bg-cover" style="background-image: url('assets/img/deco/hero-bg.webp');">
+ <h1 class="visually-hidden">Brochetterie La Maison Grecque, restaurant grec à Sherbrooke</h1>
+ <div class="hero-status"><div class="container"><div class="open-chip" data-open-status role="status"><span class="pulse"></span><span class="txt">Mardi au dimanche, dès 16&nbsp;h</span></div></div></div>
+ <button type="button" class="hero-pause" aria-label="Mettre le défilement en pause" aria-pressed="false"><i class="fa-solid fa-pause"></i></button>
  <div class="shape-4 float-bob-x"><img loading="lazy" decoding="async" width="347" height="356" src="assets/img/deco/hero-shape-4.png" alt=""></div>
  <div class="swiper hero-slider">
   <div class="swiper-wrapper">
    <div class="swiper-slide"><div class="hero-slider-items"><div class="container"><div class="row g-4 align-items-center">
     <div class="col-lg-6"><div class="hero-content">
-     <div class="open-chip" data-open-status><span class="pulse"></span><span class="txt">Mardi au dimanche, dès 16&nbsp;h</span></div>
      <span class="hero-sub">La grillade à la grecque</span>
-     <h1 class="hero-title hero_title">Brochettes <span>grecques</span></h1>
+     <p class="hero-title hero_title">Brochettes <span>grecques</span></p>
      <p>Cuites sur le gril, servies généreusement. Depuis plus de 20 ans à Sherbrooke.</p>
      <div class="hero-btn"><a href="tel:+18198221711" class="theme-btn theme-btn-lg" data-reserve-cta="site">Appelez pour réserver <i class="fa-solid fa-phone"></i></a> <a href="#menu" class="theme-btn theme-btn-outline">Voir le menu</a></div>
      <ul class="hero-facts"><li><i class="fa-solid fa-wine-glass"></i>Apportez votre vin</li><li><i class="fa-solid fa-people-roof"></i>Groupes jusqu&rsquo;à 25</li><li><i class="fa-solid fa-bag-shopping"></i>Pour emporter</li></ul>
     </div></div>
-    <div class="col-lg-6"><div class="hero-image"><img fetchpriority="high" width="1050" height="1400" src="assets/img/stock/hero-brochettes.webp" alt="Brochettes grillées servies avec frites et tomates"></div></div>
+    <div class="col-lg-6"><div class="hero-image"><img fetchpriority="high" src="assets/img/stock/hero-brochettes-sq-900.webp" srcset="assets/img/stock/hero-brochettes-sq-600.webp 600w, assets/img/stock/hero-brochettes-sq-900.webp 900w" sizes="(max-width:991px) 340px, 600px" width="900" height="900" alt="Brochettes grillées servies avec frites et tomates"></div></div>
    </div></div></div></div>
    <div class="swiper-slide"><div class="hero-slider-items"><div class="container"><div class="row g-4 align-items-center">
     <div class="col-lg-6"><div class="hero-content">
      <span class="hero-sub">Souvlaki-pita</span>
-     <h2 class="hero-title hero_title">Souvlaki <span>pita</span></h2>
+     <p class="hero-title hero_title">Souvlaki <span>pita</span></p>
      <p>Bœuf, poulet, agneau, porc, chef, crevettes ou végétarienne</p>
      <div class="hero-btn"><a href="tel:+18198221711" class="theme-btn theme-btn-lg">Appelez pour emporter <i class="fa-solid fa-phone"></i></a> <a href="#menu" class="theme-btn theme-btn-outline">Voir le menu</a></div>
      <ul class="hero-facts"><li><i class="fa-solid fa-wine-glass"></i>Apportez votre vin</li><li><i class="fa-solid fa-people-roof"></i>Groupes jusqu&rsquo;à 25</li><li><i class="fa-solid fa-bag-shopping"></i>Pour emporter</li></ul>
     </div></div>
-    <div class="col-lg-6"><div class="hero-image"><img loading="lazy" decoding="async" width="933" height="1400" src="assets/img/stock/souvlaki-pita.webp" alt="Souvlaki-pita garni de frites, de tomates et de tzatziki"></div></div>
+    <div class="col-lg-6"><div class="hero-image"><img loading="lazy" decoding="async" src="assets/img/stock/souvlaki-pita-sq-900.webp" srcset="assets/img/stock/souvlaki-pita-sq-600.webp 600w, assets/img/stock/souvlaki-pita-sq-900.webp 900w" sizes="(max-width:991px) 340px, 600px" width="900" height="900" alt="Souvlaki-pita garni de frites, de tomates et de tzatziki"></div></div>
    </div></div></div></div>
    <div class="swiper-slide"><div class="hero-slider-items"><div class="container"><div class="row g-4 align-items-center">
     <div class="col-lg-6"><div class="hero-content">
      <span class="hero-sub">Fruits de mer et grillades</span>
-     <h2 class="hero-title hero_title">Fruits de <span>mer</span></h2>
+     <p class="hero-title hero_title">Fruits de <span>mer</span></p>
      <p>Langoustines, pétoncles, crevettes et filet de sole</p>
      <div class="hero-btn"><a href="tel:+18198221711" class="theme-btn theme-btn-lg" data-reserve-cta="site">Appelez pour réserver <i class="fa-solid fa-phone"></i></a> <a href="#menu" class="theme-btn theme-btn-outline">Voir le menu</a></div>
      <ul class="hero-facts"><li><i class="fa-solid fa-wine-glass"></i>Apportez votre vin</li><li><i class="fa-solid fa-people-roof"></i>Groupes jusqu&rsquo;à 25</li><li><i class="fa-solid fa-bag-shopping"></i>Pour emporter</li></ul>
     </div></div>
-    <div class="col-lg-6"><div class="hero-image"><img loading="lazy" decoding="async" width="1400" height="934" src="assets/img/stock/fruits-de-mer.webp" alt="Assiette de fruits de mer avec crevettes"></div></div>
+    <div class="col-lg-6"><div class="hero-image"><img loading="lazy" decoding="async" src="assets/img/stock/fruits-de-mer-sq-900.webp" srcset="assets/img/stock/fruits-de-mer-sq-600.webp 600w, assets/img/stock/fruits-de-mer-sq-900.webp 900w" sizes="(max-width:991px) 340px, 600px" width="900" height="900" alt="Assiette de fruits de mer avec crevettes"></div></div>
    </div></div></div></div>
   </div>
  </div>
@@ -219,17 +223,17 @@
   <div class="col-xxl-4 col-xl-6 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".3s">
    <div class="pillar bg-cover" style="background-image:url('assets/img/stock/grill.webp')">
     <div class="content"><h2 class="title">Brochettes</h2><p class="text">Notre spécialité, cuites sur le gril</p><h3 class="price">dès 18,95&nbsp;$</h3><a href="#m-brochettes" class="theme-btn small-btn js-tab">Voir le menu <i class="fa-solid fa-arrow-right"></i></a></div>
-    <h2 class="food-title">Au gril</h2>
+    <span class="food-title" aria-hidden="true">Au gril</span>
    </div></div>
   <div class="col-xxl-4 col-xl-6 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".5s">
    <div class="pillar pillar-gold bg-cover" style="background-image:url('assets/img/stock/pita-2.webp')">
     <div class="content"><h2 class="title">Souvlaki-pita</h2><p class="text">Sept choix, dont une version végétarienne</p><h3 class="price">dès 17,95&nbsp;$</h3><a href="#m-souvlaki" class="theme-btn small-btn js-tab">Voir le menu <i class="fa-solid fa-arrow-right"></i></a></div>
-    <h2 class="food-title">En pita</h2>
+    <span class="food-title" aria-hidden="true">En pita</span>
    </div></div>
   <div class="col-xxl-4 col-xl-6 col-lg-6 col-md-6 wow fadeInUp" data-wow-delay=".7s">
-   <div class="pillar bg-cover" style="background-image:url('assets/img/stock/salade-2.webp')">
-    <div class="content"><h2 class="title">Salades</h2><p class="text">Salade grecque et salade César</p><h3 class="price">dès 17,95&nbsp;$</h3><a href="#m-salades" class="theme-btn small-btn js-tab">Voir le menu <i class="fa-solid fa-arrow-right"></i></a></div>
-    <h2 class="food-title">Grecque</h2>
+   <div class="pillar bg-cover" style="background-image:url('assets/img/stock/salade-2-760.webp')">
+    <div class="content"><h2 class="title">Salades</h2><p class="text">Salade grecque et salade César</p><h3 class="price">dès 13,95&nbsp;$</h3><a href="#m-salades" class="theme-btn small-btn js-tab">Voir le menu <i class="fa-solid fa-arrow-right"></i></a></div>
+    <span class="food-title" aria-hidden="true">Grecque</span>
    </div></div>
  </div>
 </section>
@@ -242,40 +246,40 @@
    <span class="sub-title">Les incontournables</span>
    <h2 class="tx-title sec_title">Nos spécialités</h2>
    <div class="sec-line mt-3 mb-4"><img loading="lazy" decoding="async" width="263" height="23" src="assets/img/deco/sec-line.png" alt=""></div>
-   <p>Des portions généreuses, des produits frais et une cuisine grecque servie avec le sourire.<br class="d-none d-md-block"> Les prix ci-dessous sont ceux du menu actuel.</p>
+   <p>Des portions généreuses, des produits frais et une cuisine grecque servie avec le sourire.</p>
   </div>
  </div>
  <div class="swiper shop-category-slider"><div class="swiper-wrapper">
   <div class="swiper-slide"><div class="shop-category-items style-2">
-<div class="thumb"><img loading="lazy" decoding="async" width="1120" height="1400" src="assets/img/stock/brochettes-planche.webp" alt="Brochette d'agneau"></div>
+<div class="thumb"><img loading="lazy" decoding="async" width="800" height="1000" src="assets/img/stock/brochettes-planche.webp" srcset="assets/img/stock/brochettes-planche-480.webp 480w, assets/img/stock/brochettes-planche-760.webp 760w, assets/img/stock/brochettes-planche.webp 800w" sizes="(max-width:575px) 304px, 270px" alt="Brochette d'agneau"></div>
 <div class="content"><h3 class="title"><a href="#m-brochettes" class="js-tab">Brochette d&rsquo;agneau</a></h3><p>Brochettes</p>
 <div class="pricing-item"><span class="price">20,95&nbsp;$</span><a href="#m-brochettes" class="theme-btn small-btn js-tab">Au menu</a></div></div></div></div>
 <div class="swiper-slide"><div class="shop-category-items style-3">
-<div class="thumb"><img loading="lazy" decoding="async" width="933" height="1400" src="assets/img/stock/souvlaki-pita.webp" alt="Souvlaki-pita au poulet"></div>
+<div class="thumb"><img loading="lazy" decoding="async" width="666" height="1000" src="assets/img/stock/souvlaki-pita.webp" srcset="assets/img/stock/souvlaki-pita-480.webp 480w, assets/img/stock/souvlaki-pita.webp 666w" sizes="(max-width:575px) 304px, 270px" alt="Souvlaki-pita au poulet"></div>
 <div class="content"><h3 class="title"><a href="#m-souvlaki" class="js-tab">Souvlaki-pita au poulet</a></h3><p>Souvlaki-pita</p>
 <div class="pricing-item"><span class="price">19,95&nbsp;$</span><a href="#m-souvlaki" class="theme-btn small-btn js-tab">Au menu</a></div></div></div></div>
 <div class="swiper-slide"><div class="shop-category-items ">
-<div class="thumb"><img loading="lazy" decoding="async" width="1400" height="934" src="assets/img/stock/meze-pikilia.webp" alt="Pikilia"></div>
-<div class="content"><h3 class="title"><a href="#m-entrees" class="js-tab">Pikilia</a></h3><p>Tzatziki, dolmades, olives et plus</p>
+<div class="thumb"><img loading="lazy" decoding="async" width="1000" height="667" src="assets/img/stock/meze-pikilia.webp" srcset="assets/img/stock/meze-pikilia-480.webp 480w, assets/img/stock/meze-pikilia-760.webp 760w, assets/img/stock/meze-pikilia.webp 1000w" sizes="(max-width:575px) 304px, 270px" alt="Pikilia"></div>
+<div class="content"><h3 class="title"><a href="#m-entrees" class="js-tab">Pikilia</a></h3><p>Entrées</p>
 <div class="pricing-item"><span class="price">25,95&nbsp;$</span><a href="#m-entrees" class="theme-btn small-btn js-tab">Au menu</a></div></div></div></div>
 <div class="swiper-slide"><div class="shop-category-items style-2">
-<div class="thumb"><img loading="lazy" decoding="async" width="1400" height="934" src="assets/img/stock/salade-grecque.webp" alt="Salade grecque"></div>
+<div class="thumb"><img loading="lazy" decoding="async" width="1000" height="667" src="assets/img/stock/salade-grecque.webp" srcset="assets/img/stock/salade-grecque-480.webp 480w, assets/img/stock/salade-grecque-760.webp 760w, assets/img/stock/salade-grecque.webp 1000w" sizes="(max-width:575px) 304px, 270px" alt="Salade grecque"></div>
 <div class="content"><h3 class="title"><a href="#m-salades" class="js-tab">Salade grecque</a></h3><p>Salades</p>
 <div class="pricing-item"><span class="price">17,95&nbsp;$</span><a href="#m-salades" class="theme-btn small-btn js-tab">Au menu</a></div></div></div></div>
 <div class="swiper-slide"><div class="shop-category-items style-3">
-<div class="thumb"><img loading="lazy" decoding="async" width="934" height="1400" src="assets/img/stock/cotelettes.webp" alt="Côtelettes d'agneau"></div>
+<div class="thumb"><img loading="lazy" decoding="async" width="667" height="1000" src="assets/img/stock/cotelettes.webp" srcset="assets/img/stock/cotelettes-480.webp 480w, assets/img/stock/cotelettes.webp 667w" sizes="(max-width:575px) 304px, 270px" alt="Côtelettes d'agneau"></div>
 <div class="content"><h3 class="title"><a href="#m-plats" class="js-tab">Côtelettes d&rsquo;agneau</a></h3><p>Plats principaux</p>
 <div class="pricing-item"><span class="price">25,95&nbsp;$</span><a href="#m-plats" class="theme-btn small-btn js-tab">Au menu</a></div></div></div></div>
 <div class="swiper-slide"><div class="shop-category-items ">
-<div class="thumb"><img loading="lazy" decoding="async" width="1400" height="934" src="assets/img/stock/fruits-de-mer.webp" alt="Assiette de fruits de mer"></div>
+<div class="thumb"><img loading="lazy" decoding="async" width="1000" height="667" src="assets/img/stock/fruits-de-mer.webp" srcset="assets/img/stock/fruits-de-mer-480.webp 480w, assets/img/stock/fruits-de-mer-760.webp 760w, assets/img/stock/fruits-de-mer.webp 1000w" sizes="(max-width:575px) 304px, 270px" alt="Assiette de fruits de mer"></div>
 <div class="content"><h3 class="title"><a href="#m-speciaux" class="js-tab">Assiette de fruits de mer</a></h3><p>Langoustines, pétoncles, crevettes, sole</p>
 <div class="pricing-item"><span class="price">21,95&nbsp;$</span><a href="#m-speciaux" class="theme-btn small-btn js-tab">Au menu</a></div></div></div></div>
 <div class="swiper-slide"><div class="shop-category-items style-2">
-<div class="thumb"><img loading="lazy" decoding="async" width="1400" height="1050" src="assets/img/stock/crevettes-grill.webp" alt="Brochette de crevettes"></div>
+<div class="thumb"><img loading="lazy" decoding="async" width="1000" height="750" src="assets/img/stock/crevettes-grill.webp" srcset="assets/img/stock/crevettes-grill-480.webp 480w, assets/img/stock/crevettes-grill-760.webp 760w, assets/img/stock/crevettes-grill.webp 1000w" sizes="(max-width:575px) 304px, 270px" alt="Brochette de crevettes"></div>
 <div class="content"><h3 class="title"><a href="#m-brochettes" class="js-tab">Brochette de crevettes</a></h3><p>Brochettes</p>
 <div class="pricing-item"><span class="price">18,95&nbsp;$</span><a href="#m-brochettes" class="theme-btn small-btn js-tab">Au menu</a></div></div></div></div>
 <div class="swiper-slide"><div class="shop-category-items style-3">
-<div class="thumb"><img loading="lazy" decoding="async" width="1400" height="804" src="assets/img/stock/baklava.webp" alt="Baklava"></div>
+<div class="thumb"><img loading="lazy" decoding="async" width="1000" height="574" src="assets/img/stock/baklava.webp" srcset="assets/img/stock/baklava-480.webp 480w, assets/img/stock/baklava-760.webp 760w, assets/img/stock/baklava.webp 1000w" sizes="(max-width:575px) 304px, 270px" alt="Baklava"></div>
 <div class="content"><h3 class="title"><a href="#m-desserts" class="js-tab">Baklava</a></h3><p>Desserts</p>
 <div class="pricing-item"><span class="price">6,50&nbsp;$</span><a href="#m-desserts" class="theme-btn small-btn js-tab">Au menu</a></div></div></div></div>
  </div>
@@ -300,7 +304,7 @@
       </div>
      </div>
      <div class="col-lg-6 wow fadeInUp" data-wow-delay=".7s">
-      <div class="collage collage-photo bg-cover" style="background-image:url('assets/img/stock/brochettes-planche.webp')">
+      <div class="collage collage-photo bg-cover" style="background-image:url('assets/img/stock/brochettes-planche-760.webp')">
        <div class="collage-text"><h2 class="title">La brochette,<br>notre spécialité</h2></div>
       </div>
      </div>
@@ -308,7 +312,7 @@
    </div>
    <div class="col-xl-4 wow fadeInUp" data-wow-delay=".9s">
     <div class="collage collage-tall collage-photo bg-cover" style="background-image:url('assets/img/stock/cotelettes.webp')">
-     <div class="collage-text"><span class="eyebrow">Menu spéciaux</span><h2 class="title">Fruits de mer et steaks</h2><p>Assiette de fruits de mer, jarret d&rsquo;agneau, filet de sole et plus encore.</p></div>
+     <div class="collage-text"><span class="eyebrow">Menu des spéciaux</span><h2 class="title">Fruits de mer et steaks</h2><p>Assiette de fruits de mer, jarret d&rsquo;agneau, filet de sole et plus encore.</p></div>
      <a href="#m-speciaux" class="theme-btn small-btn js-tab">Voir les spéciaux <i class="fa-solid fa-arrow-right"></i></a>
     </div>
    </div>
@@ -326,7 +330,7 @@
    <div class="sec-line mt-3 mb-4"><img loading="lazy" decoding="async" width="263" height="23" src="assets/img/deco/sec-line.png" alt=""></div>
    <p class="menu-intro">Tous nos plats sont servis dans de généreuses portions, à un prix attractif. Apportez votre vin.</p>
   </div>
-  <ul class="nav"><li class="nav-item"><a href="#m-entrees" data-bs-toggle="tab" class="nav-link active">Entrées</a></li><li class="nav-item"><a href="#m-brochettes" data-bs-toggle="tab" class="nav-link">Brochettes</a></li><li class="nav-item"><a href="#m-souvlaki" data-bs-toggle="tab" class="nav-link">Souvlaki-pita</a></li><li class="nav-item"><a href="#m-mediterraneennes" data-bs-toggle="tab" class="nav-link">Assiettes méditerranéennes</a></li><li class="nav-item"><a href="#m-plats" data-bs-toggle="tab" class="nav-link">Plats principaux</a></li><li class="nav-item"><a href="#m-salades" data-bs-toggle="tab" class="nav-link">Salades et extras</a></li><li class="nav-item"><a href="#m-speciaux" data-bs-toggle="tab" class="nav-link">Menu spéciaux</a></li><li class="nav-item"><a href="#m-desserts" data-bs-toggle="tab" class="nav-link">Desserts et breuvages</a></li></ul><div class="tab-content"><div id="m-entrees" class="tab-pane fade show active"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Soupe du jour</h3><span class="price">4,55 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Tzatziki</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Ellies</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Dolmades</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Spanakopita</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Tarama</h3><span class="price">13,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Feta</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Calamari</h3><span class="price">13,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Feuilleté au fromage</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Ailes de poulet</h3><span class="price">13,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">½ Pikilia</h3><span class="price">16,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Pikilia</h3><span class="price">25,95 $</span></div></div></div></div></div></div><div id="m-brochettes" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Brochette de bœuf</h3><span class="price">20,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette d’agneau</h3><span class="price">20,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette de poulet</h3><span class="price">18,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette de porc</h3><span class="price">18,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette du chef</h3><span class="price">20,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette de crevettes</h3><span class="price">18,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Bœuf et poulet</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Agneau et bœuf</h3><span class="price">32,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poulet et agneau</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Porc et bœuf</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poulet et porc</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Bœuf et chef</h3><span class="price">32,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Chef et poulet</h3><span class="price">31,95 $</span></div></div></div></div></div></div><div id="m-souvlaki" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita végétarienne</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita de bœuf</h3><span class="price">22,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita de poulet</h3><span class="price">19,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita d’agneau</h3><span class="price">22,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita de porc</h3><span class="price">19,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita du chef</h3><span class="price">22,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita de crevettes</h3><span class="price">19,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, bœuf</h3><span class="price">32,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, poulet</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, agneau</h3><span class="price">32,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, porc</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, chef</h3><span class="price">32,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, crevettes</h3><span class="price">31,95 $</span></div></div></div></div></div><p class="menu-note">Assiettes enfant à moitié prix, en salle à manger seulement.</p></div><div id="m-mediterraneennes" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Bœuf et crevettes</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poulet et crevettes</h3><span class="price">30,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Porc et crevettes</h3><span class="price">30,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Agneau et crevettes</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Chef et crevettes</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Crevettes et crevettes</h3><span class="price">30,95 $</span></div></div></div></div></div></div><div id="m-plats" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Assiette économique&nbsp;: crevettes, poulet ou porc</h3><span class="price">16,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Assiette économique&nbsp;: agneau, bœuf ou chef</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Moussaka</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Moussaka patates</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Moussaka végétarienne</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Demi-poulet</h3><span class="price">19,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Côtelettes d’agneau</h3><span class="price">25,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Shish-kebab</h3><span class="price">25,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">½ Poutine grecque</h3><p>Jambon, bacon, champignons, piment</p><span class="price">16,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poutine grecque</h3><span class="price">20,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poutine régulière</h3><span class="price">16,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poutine au poulet</h3><span class="price">20,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">½ Poutine</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Filet de saumon sur César</h3><span class="price">19,95 $</span></div></div></div></div></div></div><div id="m-salades" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Salade grecque</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Salade César</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">½ Salade César</h3><span class="price">13,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Extra patates</h3><span class="price">6,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Extra riz</h3><span class="price">6,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Extra salade</h3><span class="price">4,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette seule, 8 po</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette seule, 9 po</h3><span class="price">13,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita seul</h3><span class="price">14,95 $</span></div></div></div></div></div></div><div id="m-speciaux" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Assiette de fruits de mer</h3><p>Langoustines, pétoncles, crevettes, filet de sole</p><span class="price">21,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Steak de poulet</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">½ lb de crevettes</h3><span class="price">18,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Assiette de langoustines</h3><span class="price">18,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Assiette combinée de saumon et poitrine de poulet sur César</h3><span class="price">24,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Steak aux piments et ¼ lb de crevettes</h3><span class="price">27,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Saumon et ¼ lb de crevettes</h3><span class="price">24,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Steak de poulet et ¼ lb de crevettes</h3><span class="price">24,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Steak aux piments verts</h3><span class="price">22,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poulet chasseur</h3><span class="price">18,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Filet de sole</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Jarret d’agneau</h3><span class="price">18,95 $</span></div></div></div></div></div><p class="menu-note">Tous nos prix sont sujets à changement sans préavis.</p></div><div id="m-desserts" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Baklava</h3><span class="price">6,50 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Gâteau au fromage</h3><span class="price">6,50 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Gâteau au chocolat</h3><span class="price">6,50 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Gâteau forêt-noire</h3><span class="price">6,50 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Thé</h3><span class="price">3,55 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Café</h3><span class="price">3,55 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Chocolat chaud</h3><span class="price">3,55 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Liqueur</h3><span class="price">3,55 $</span></div></div></div></div></div></div></div>
+  <ul class="nav"><li class="nav-item"><a href="#m-entrees" data-bs-toggle="tab" class="nav-link active">Entrées</a></li><li class="nav-item"><a href="#m-brochettes" data-bs-toggle="tab" class="nav-link">Brochettes</a></li><li class="nav-item"><a href="#m-souvlaki" data-bs-toggle="tab" class="nav-link">Souvlaki-pita</a></li><li class="nav-item"><a href="#m-mediterraneennes" data-bs-toggle="tab" class="nav-link">Assiettes méditerranéennes</a></li><li class="nav-item"><a href="#m-plats" data-bs-toggle="tab" class="nav-link">Plats principaux</a></li><li class="nav-item"><a href="#m-salades" data-bs-toggle="tab" class="nav-link">Salades et extras</a></li><li class="nav-item"><a href="#m-speciaux" data-bs-toggle="tab" class="nav-link">Menu des spéciaux</a></li><li class="nav-item"><a href="#m-desserts" data-bs-toggle="tab" class="nav-link">Desserts et breuvages</a></li></ul><div class="tab-content"><div id="m-entrees" class="tab-pane fade show active"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Soupe du jour</h3><span class="price">4,55 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Tzatziki</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Ellies</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Dolmades</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Spanakopita</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Tarama</h3><span class="price">13,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Feta</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Calamari</h3><span class="price">13,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Feuilleté au fromage</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Ailes de poulet</h3><span class="price">13,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">½ Pikilia</h3><span class="price">16,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Pikilia</h3><span class="price">25,95 $</span></div></div></div></div></div></div><div id="m-brochettes" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Brochette de bœuf</h3><span class="price">20,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette d’agneau</h3><span class="price">20,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette de poulet</h3><span class="price">18,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette de porc</h3><span class="price">18,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette du chef</h3><span class="price">20,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette de crevettes</h3><span class="price">18,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Bœuf et poulet</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Agneau et bœuf</h3><span class="price">32,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poulet et agneau</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Porc et bœuf</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poulet et porc</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Bœuf et chef</h3><span class="price">32,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Chef et poulet</h3><span class="price">31,95 $</span></div></div></div></div></div></div><div id="m-souvlaki" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita végétarienne</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita de bœuf</h3><span class="price">22,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita de poulet</h3><span class="price">19,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita d’agneau</h3><span class="price">22,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita de porc</h3><span class="price">19,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita du chef</h3><span class="price">22,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita de crevettes</h3><span class="price">19,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, bœuf</h3><span class="price">32,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, poulet</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, agneau</h3><span class="price">32,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, porc</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, chef</h3><span class="price">32,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Combiné brochette et pita, crevettes</h3><span class="price">31,95 $</span></div></div></div></div></div><p class="menu-note">Assiettes enfant à moitié prix, en salle à manger seulement.</p></div><div id="m-mediterraneennes" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Bœuf et crevettes</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poulet et crevettes</h3><span class="price">30,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Porc et crevettes</h3><span class="price">30,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Agneau et crevettes</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Chef et crevettes</h3><span class="price">31,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Crevettes et crevettes</h3><span class="price">30,95 $</span></div></div></div></div></div></div><div id="m-plats" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Assiette économique&nbsp;: crevettes, poulet ou porc</h3><span class="price">16,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Assiette économique&nbsp;: agneau, bœuf ou chef</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Moussaka</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Moussaka patates</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Moussaka végétarienne</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Demi-poulet</h3><span class="price">19,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Côtelettes d’agneau</h3><span class="price">25,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Shish-kebab</h3><span class="price">25,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">½ Poutine grecque</h3><p>Jambon, bacon, champignons, piment</p><span class="price">16,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poutine grecque</h3><span class="price">20,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poutine régulière</h3><span class="price">16,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poutine au poulet</h3><span class="price">20,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">½ Poutine</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Filet de saumon sur César</h3><span class="price">19,95 $</span></div></div></div></div></div></div><div id="m-salades" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Salade grecque</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Salade César</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">½ Salade César</h3><span class="price">13,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Extra patates</h3><span class="price">6,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Extra riz</h3><span class="price">6,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Extra salade</h3><span class="price">4,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette seule, 8 po</h3><span class="price">11,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Brochette seule, 9 po</h3><span class="price">13,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Souvlaki-pita seul</h3><span class="price">14,95 $</span></div></div></div></div></div></div><div id="m-speciaux" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Assiette de fruits de mer</h3><p>Langoustines, pétoncles, crevettes, filet de sole</p><span class="price">21,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Steak de poulet</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">½ lb de crevettes</h3><span class="price">18,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Assiette de langoustines</h3><span class="price">18,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Assiette combinée de saumon et poitrine de poulet sur César</h3><span class="price">24,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Steak aux piments et ¼ lb de crevettes</h3><span class="price">27,95 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Saumon et ¼ lb de crevettes</h3><span class="price">24,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Steak de poulet et ¼ lb de crevettes</h3><span class="price">24,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Steak aux piments verts</h3><span class="price">22,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Poulet chasseur</h3><span class="price">18,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Filet de sole</h3><span class="price">17,95 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Jarret d’agneau</h3><span class="price">18,95 $</span></div></div></div></div></div><p class="menu-note">Tous nos prix sont sujets à changement sans préavis.</p></div><div id="m-desserts" class="tab-pane fade"><div class="row g-4"><div class="col-lg-6"><div class="food-menu-wrapper"><div class="food-menu-items"><div class="content"><h3 class="title">Baklava</h3><span class="price">6,50 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Gâteau au fromage</h3><span class="price">6,50 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Gâteau au chocolat</h3><span class="price">6,50 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Gâteau forêt-noire</h3><span class="price">6,50 $</span></div></div></div></div><div class="col-lg-6"><div class="food-menu-wrapper style-2"><div class="food-menu-items"><div class="content"><h3 class="title">Thé</h3><span class="price">3,55 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Café</h3><span class="price">3,55 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Chocolat chaud</h3><span class="price">3,55 $</span></div></div><div class="food-menu-items"><div class="content"><h3 class="title">Liqueur</h3><span class="price">3,55 $</span></div></div></div></div></div></div></div>
  </div>
 </section>
 
@@ -345,7 +349,7 @@
    <a href="tel:+18198221711" class="theme-btn theme-btn-lg wow fadeInUp" data-reserve-cta="site">Appelez pour réserver <i class="fa-solid fa-phone"></i></a>
   </div></div>
   <div class="col-lg-5 order-1 order-lg-2"><div class="arch-wrap wow fadeInUp" data-wow-delay=".2s">
-   <div class="arch"><img loading="lazy" decoding="async" width="1400" height="945" src="assets/img/stock/byob-vin.webp" alt="Vin rouge versé dans un verre lors d&rsquo;un repas"></div>
+   <div class="arch"><img loading="lazy" decoding="async" width="1000" height="675" src="assets/img/stock/byob-vin.webp" srcset="assets/img/stock/byob-vin-480.webp 480w, assets/img/stock/byob-vin-760.webp 760w, assets/img/stock/byob-vin.webp 1000w" sizes="(max-width:991px) 340px, 520px" alt="Vin rouge versé dans un verre lors d&rsquo;un repas"></div>
    <div class="ring-badge" aria-hidden="true">
     <svg viewBox="0 0 200 200"><defs><path id="ringpath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#ringpath">Apportez votre vin · Apportez votre vin · </textPath></text></svg>
     <i class="fa-solid fa-wine-glass"></i>
@@ -358,16 +362,16 @@
 <section class="feature-section fix">
  <div class="row">
   <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".2s"><div class="feature-box-items">
-   <div class="icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+   <div class="icon"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 42L42 6"/><rect x="12" y="26" width="9" height="9" rx="3" transform="rotate(-45 16.5 30.5)"/><rect x="19.5" y="19.5" width="9" height="9" rx="3" transform="rotate(-45 24 24)"/><rect x="27" y="12" width="9" height="9" rx="3" transform="rotate(-45 31.5 16.5)"/></svg></div>
    <div class="content"><h2 class="title">La brochette</h2><p>Notre spécialité, cuite sur le gril.</p><a href="#menu" class="theme-btn theme-bg-2">Voir le menu <i class="fa-solid fa-arrow-right"></i></a></div><span class="number">01</span></div></div>
   <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".4s"><div class="feature-box-items active">
-   <div class="icon"><i class="fa-solid fa-heart"></i></div>
+   <div class="icon"><span class="ico-num" aria-hidden="true">20+</span></div>
    <div class="content"><h2 class="title">Plus de 20 ans</h2><p>Une brochetterie familiale et accueillante, à Sherbrooke.</p><a href="#histoire" class="theme-btn theme-bg-2">Notre histoire <i class="fa-solid fa-arrow-right"></i></a></div><span class="number">02</span></div></div>
   <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".6s"><div class="feature-box-items">
-   <div class="icon"><i class="fa-solid fa-people-roof"></i></div>
+   <div class="icon"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="7" width="32" height="15" rx="2"/><rect x="8" y="26" width="32" height="15" rx="2"/><path d="M14 14.5h8M14 33.5h8M30 14.5h4M30 33.5h4"/></svg></div>
    <div class="content"><h2 class="title">Deux salles</h2><p>Deux salles sur deux étages. Groupes jusqu&rsquo;à 25 personnes.</p><a href="#groupes" class="theme-btn theme-bg-2">Les groupes <i class="fa-solid fa-arrow-right"></i></a></div><span class="number">03</span></div></div>
   <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".8s"><div class="feature-box-items">
-   <div class="icon"><i class="fa-solid fa-bag-shopping"></i></div>
+   <div class="icon"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 17h26l-2.2 24H13.2z"/><path d="M17 17v-4a7 7 0 0 1 14 0v4"/></svg></div>
    <div class="content"><h2 class="title">Pour emporter</h2><p>Commandez par téléphone. Mêmes heures que la salle à manger.</p><a href="tel:+18198221711" class="theme-btn theme-bg-2">Appeler <i class="fa-solid fa-phone"></i></a></div><span class="number">04</span></div></div>
  </div>
 </section>
@@ -377,8 +381,7 @@
  <div class="container"><div class="row g-5 align-items-center">
   <div class="col-lg-6 wow fadeInUp" data-wow-delay=".2s">
    <div class="story-photos">
-    <div class="arch story-arch"><img width="933" height="1400" src="assets/img/stock/histoire-gril.webp" alt="Brochettes de viande grillées sur le feu" loading="lazy"></div>
-    <figure class="story-press"><img width="1400" height="934" src="assets/img/stock/meze-pikilia.webp" alt="Plats à partager et trempettes méditerranéennes" loading="lazy"><figcaption>À partager</figcaption></figure>
+    <div class="arch story-arch"><img width="666" height="1000" src="assets/img/stock/histoire-gril.webp" srcset="assets/img/stock/histoire-gril-480.webp 480w, assets/img/stock/histoire-gril.webp 666w" sizes="(max-width:991px) 340px, 520px" alt="Brochettes de viande grillées sur le feu" loading="lazy"></div>
    </div>
   </div>
   <div class="col-lg-6 wow fadeInUp" data-wow-delay=".4s">
@@ -436,7 +439,7 @@
 <section id="groupes" class="groups-section fix section-padding">
  <div class="container"><div class="row g-5 align-items-center">
   <div class="col-lg-5"><div class="arch-wrap wow fadeInUp">
-   <div class="arch arch-gold"><img width="1400" height="934" src="assets/img/stock/groupe-table.webp" alt="Groupe d&rsquo;amis attablés autour d&rsquo;un grand repas" loading="lazy"></div>
+   <div class="arch arch-gold"><img width="1000" height="667" src="assets/img/stock/groupe-table.webp" srcset="assets/img/stock/groupe-table-480.webp 480w, assets/img/stock/groupe-table-760.webp 760w, assets/img/stock/groupe-table.webp 1000w" sizes="(max-width:991px) 340px, 520px" alt="Groupe d&rsquo;amis attablés autour d&rsquo;un grand repas" loading="lazy"></div>
    <div class="group-num" aria-hidden="true"><b>25</b><span>personnes</span></div>
   </div></div>
   <div class="col-lg-7"><div class="group-copy">
@@ -463,9 +466,9 @@
    <p>Une ambiance conviviale, un service courtois et des tables dressées pour vous accueillir en famille, entre amis ou en groupe.</p>
   </div>
   <div class="row g-3">
-   <div class="col-md-4 wow fadeInUp" data-wow-delay=".2s"><figure class="room-fig"><img width="1400" height="934" src="assets/img/stock/salle-tables.webp" alt="Tables dressées avec verres et serviettes" loading="lazy"></figure></div>
-   <div class="col-md-4 wow fadeInUp" data-wow-delay=".4s"><figure class="room-fig"><img width="1400" height="934" src="assets/img/stock/salle-bleu.webp" alt="Tables dressées aux nappes bleues et blanches" loading="lazy"></figure></div>
-   <div class="col-md-4 wow fadeInUp" data-wow-delay=".6s"><figure class="room-fig"><img width="1400" height="1050" src="assets/img/stock/salle-interieur.webp" alt="Salle à manger chaleureuse aux tables de bois" loading="lazy"></figure></div>
+   <div class="col-md-4 wow fadeInUp" data-wow-delay=".2s"><figure class="room-fig"><img width="1000" height="667" src="assets/img/stock/salle-tables.webp" srcset="assets/img/stock/salle-tables-480.webp 480w, assets/img/stock/salle-tables-760.webp 760w, assets/img/stock/salle-tables.webp 1000w" sizes="(max-width:767px) 92vw, 440px" alt="Tables dressées avec verres et serviettes" loading="lazy"></figure></div>
+   <div class="col-md-4 wow fadeInUp" data-wow-delay=".4s"><figure class="room-fig"><img width="1000" height="667" src="assets/img/stock/salle-bleu.webp" srcset="assets/img/stock/salle-bleu-480.webp 480w, assets/img/stock/salle-bleu-760.webp 760w, assets/img/stock/salle-bleu.webp 1000w" sizes="(max-width:767px) 92vw, 440px" alt="Tables dressées aux nappes bleues et blanches" loading="lazy"></figure></div>
+   <div class="col-md-4 wow fadeInUp" data-wow-delay=".6s"><figure class="room-fig"><img width="1000" height="750" src="assets/img/stock/salle-interieur.webp" srcset="assets/img/stock/salle-interieur-480.webp 480w, assets/img/stock/salle-interieur-760.webp 760w, assets/img/stock/salle-interieur.webp 1000w" sizes="(max-width:767px) 92vw, 440px" alt="Salle à manger chaleureuse aux tables de bois" loading="lazy"></figure></div>
   </div>
   <p class="placeholder-note text-center mt-3">[Photos d&rsquo;ambiance à titre d&rsquo;illustration. Les photos de la salle seront ajoutées après la séance photo.]</p>
  </div>
@@ -488,7 +491,7 @@
     <div class="col-12"><p class="placeholder-note">[À compléter&nbsp;: courriel du restaurant, Facebook et Instagram, à confirmer avec le client]</p></div>
    </div>
   </div></div>
-  <div class="col-lg-6"><div class="contact-image-1"><div class="arch arch-wide"><img width="1400" height="934" src="assets/img/stock/contact-chandelle.webp" alt="Table dressée avec verre de vin et chandelles" loading="lazy"></div></div></div>
+  <div class="col-lg-6"><div class="contact-image-1"><div class="arch arch-wide"><img width="1000" height="667" src="assets/img/stock/contact-chandelle.webp" srcset="assets/img/stock/contact-chandelle-480.webp 480w, assets/img/stock/contact-chandelle-760.webp 760w, assets/img/stock/contact-chandelle.webp 1000w" sizes="(max-width:991px) 340px, 520px" alt="Table dressée avec verre de vin et chandelles" loading="lazy"></div></div></div>
  </div></div>
 </section>
 
@@ -506,17 +509,18 @@
     <form class="contact-form" action="https://formsubmit.co/alex@roymarketing.ca" method="POST" accept-charset="utf-8">
      <input type="hidden" name="_subject" value="Nouveau message, site La Maison Grecque">
      <input type="hidden" name="_template" value="table">
-     <input type="hidden" name="_captcha" value="true">
+     <input type="hidden" name="_captcha" value="false">
      <input type="hidden" name="_next" value="https://brochetterie.roymarketing.ca/merci.html">
      <input type="text" name="_honey" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
      <div class="row g-3">
-      <div class="col-md-6"><label for="f-nom">Nom</label><input id="f-nom" name="nom" type="text" required autocomplete="name"></div>
-      <div class="col-md-6"><label for="f-courriel">Courriel</label><input id="f-courriel" name="courriel" type="email" required autocomplete="email"></div>
-      <div class="col-md-6"><label for="f-tel">Téléphone</label><input id="f-tel" name="téléphone" type="tel" autocomplete="tel"></div>
+      <div class="col-md-6"><label for="f-nom">Nom <span class="req" aria-hidden="true">*</span></label><input id="f-nom" name="nom" type="text" required autocomplete="name"></div>
+      <div class="col-md-6"><label for="f-courriel">Courriel <span class="req" aria-hidden="true">*</span></label><input id="f-courriel" name="courriel" type="email" required autocomplete="email"></div>
+      <div class="col-md-6"><label for="f-tel">Téléphone</label><input id="f-tel" name="telephone" type="tel" autocomplete="tel"></div>
       <div class="col-md-6"><label for="f-sujet">Sujet</label>
        <select id="f-sujet" name="sujet"><option value="Général">Général</option><option value="Groupe">Groupe</option><option value="Pour emporter">Pour emporter</option></select></div>
-      <div class="col-12"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="5" required></textarea></div>
-      <div class="col-12"><label class="consent"><input type="checkbox" name="consentement" value="Oui" required> <span>J&rsquo;accepte que mes renseignements soient utilisés uniquement pour répondre à ma demande (Loi&nbsp;25). Ils ne sont ni vendus ni partagés.</span></label></div>
+      <div class="col-12"><label for="f-msg">Message <span class="req" aria-hidden="true">*</span></label><textarea id="f-msg" name="message" rows="5" required></textarea></div>
+      <div class="col-12"><label class="consent"><input type="checkbox" name="consentement" value="Oui" required> <span>J&rsquo;accepte que mes renseignements soient utilisés uniquement pour répondre à ma demande (Loi&nbsp;25). Ils ne sont ni vendus ni partagés. <span class="req" aria-hidden="true">*</span></span></label></div>
+      <div class="col-12"><p class="req-note"><span aria-hidden="true">*</span> Champs obligatoires</p></div>
       <div class="col-12"><button type="submit" class="theme-btn theme-btn-lg">Envoyer le message <i class="fa-solid fa-paper-plane"></i></button></div>
      </div>
     </form>
@@ -524,6 +528,8 @@
   </div>
  </div></div>
 </section>
+
+</main>
 
 <!-- Pied de page -->
 <footer class="footer-section p-relative footer-fix-padding-2 z-index-1">
@@ -550,8 +556,10 @@
      <li><a href="#m-entrees" class="js-tab"><i class="fa-solid fa-chevron-right"></i> Entrées</a></li>
      <li><a href="#m-brochettes" class="js-tab"><i class="fa-solid fa-chevron-right"></i> Brochettes</a></li>
      <li><a href="#m-souvlaki" class="js-tab"><i class="fa-solid fa-chevron-right"></i> Souvlaki-pita</a></li>
+     <li><a href="#m-mediterraneennes" class="js-tab"><i class="fa-solid fa-chevron-right"></i> Assiettes méditerranéennes</a></li>
      <li><a href="#m-plats" class="js-tab"><i class="fa-solid fa-chevron-right"></i> Plats principaux</a></li>
-     <li><a href="#m-speciaux" class="js-tab"><i class="fa-solid fa-chevron-right"></i> Menu spéciaux</a></li>
+     <li><a href="#m-salades" class="js-tab"><i class="fa-solid fa-chevron-right"></i> Salades et extras</a></li>
+     <li><a href="#m-speciaux" class="js-tab"><i class="fa-solid fa-chevron-right"></i> Menu des spéciaux</a></li>
      <li><a href="#m-desserts" class="js-tab"><i class="fa-solid fa-chevron-right"></i> Desserts et breuvages</a></li>
     </ul></div></div>
    <div class="col-xl-3 col-lg-4 col-md-6"><div class="footer-widget-items">
@@ -579,16 +587,16 @@
  </div></div></div>
 </footer>
 
-<a href="tel:+18198221711" class="mobile-call" aria-label="Appeler la Maison Grecque"><i class="fa-solid fa-phone"></i> Appeler · 819-822-1711</a>
+<aside aria-label="Appel rapide"><a href="tel:+18198221711" class="mobile-call"><i class="fa-solid fa-phone"></i> Appeler · 819-822-1711</a></aside>
 </div>
 
 <div id="reservation-slot" data-reservations-enabled="false" hidden></div>
-<script src="assets/js/config.js"></script>
-<script src="assets/js/jquery-3.7.1.min.js"></script>
-<script src="assets/js/bootstrap.bundle.min.js"></script>
-<script src="assets/js/swiper-bundle.min.js"></script>
-<script src="assets/js/jquery.meanmenu.min.js"></script>
-<script src="assets/js/wow.min.js"></script>
-<script src="assets/js/site.js"></script>
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/jquery-3.7.1.min.js" defer></script>
+<script src="assets/js/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/swiper-bundle.min.js" defer></script>
+<script src="assets/js/jquery.meanmenu.min.js" defer></script>
+<script src="assets/js/wow.min.js" defer></script>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

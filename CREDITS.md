@@ -9,7 +9,7 @@ Maquette de présentation (non publique) de la Brochetterie La Maison Grecque, p
 - Bibliothèques : jQuery, Bootstrap 5, Swiper, MeanMenu, WOW.js (licence MIT).
 
 ## Photos de banque d'images (Pexels, licence Pexels : usage libre, attribution non requise)
-Source de la licence : https://www.pexels.com/license/ . Fichiers convertis en WebP et redimensionnés à 1400 px max. Toutes sont des **substituts** à remplacer par les photos de la séance professionnelle. Aucune photo réelle du client n'est utilisée, à l'exception du logo.
+Source de la licence : https://www.pexels.com/license/ . Fichiers convertis en WebP (plusieurs tailles) et redimensionnés à 1400 px max. Toutes sont des **substituts** à remplacer par les photos de la séance professionnelle. Aucune photo réelle du client n'est utilisée, à l'exception du logo.
 
 | Fichier | Auteur | Page source |
 |---|---|---|
@@ -38,3 +38,8 @@ Source de la licence : https://www.pexels.com/license/ . Fichiers convertis en W
 
 ## Décor du gabarit
 Fichiers dans assets/img/deco (persil, tomates, ornements, texture ardoise) : fournis avec le thème Foodies. Les ornements verts ont été recolorés.
+
+## Traitements appliqués
+- assets/img/stock/groupe-table*.webp : photo Pexels de Rene Terp recolorée en bichromie marine et crème.
+- assets/img/og.jpg : recadrage 1200 x 630 de la photo fruits-de-mer (Roken Manases, Pexels).
+- Polices Font Awesome : sous-ensemble des icônes utilisées. CSS : purgé et minifié (sources hors dépôt).
